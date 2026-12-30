@@ -1,24 +1,15 @@
-<h1>Olá, meu nome é <strong>Felipe</strong>!</h1>
+<h2> Olá, me chamo Felipe!<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHF6NTdnZ2dpcm1rNnltcnZyZ3lwdHE1aXVheXBiZHl4NG9tMWVreCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/UuzwffmvtBNGjYyEUe/giphy.gif" width="50"></h2>
+<img align='right' src="https://media.giphy.com/media/ieyl9zmCjO4b4t6qoY/giphy.gif" width="230">
 
-<h2>Tecnologias Principais</h2>
-<ul>
-  <li>C#</li>
-  <li>ASP.NET</li>
-  <li>SQL</li>
-  <li>Git & Github</li>
-</ul>
+[![Linkedin: felipecostasiq](https://img.shields.io/badge/-felipecostasiq-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/felipecostasiq/)
+[![GitHub FelipeCostaq](https://img.shields.io/github/followers/FelipeCostaq?label=follow&style=social)](https://github.com/FelipeCostaq)
 
-<h2>Contato</h2>
-<div>
-  <a href="https://www.linkedin.com/in/felipecostasiq" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo" />
-  </a>
-  <a href="mailto:felipecostasiqu@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo" />
-  </a>
-</div>
+```cs
+var felipe = new Dictionary<string, List<string>>
+{
+    ["code"] = ["C#", "ASP.NET", "SQL", "React.js"],
+    ["tools"] = ["Git", "GitHub", "Docker"],
+    ["architecture"] = ["Clean Architecture", "Domain-Driven Design"]
+};
 
-
-
-
-
+```
